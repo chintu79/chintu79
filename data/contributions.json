@@ -1,22 +1,22 @@
 {
   "username": "chintu79",
-  "generated_at": "2026-11-28T14:24:13Z",
+  "generated_at": "2026-11-29T14:26:43Z",
   "range": {
-    "start": "2025-11-23",
+    "start": "2025-11-30",
+    "end": "2026-11-29"
+  },
+  "total_contributions": 791,
+  "active_days": 108,
+  "avg_per_active_day": 7.3,
+  "current_streak": {
+    "length": 21,
+    "start": "2026-11-08",
     "end": "2026-11-28"
   },
-  "total_contributions": 790,
-  "active_days": 107,
-  "avg_per_active_day": 7.4,
-  "current_streak": {
-    "length": 20,
-    "start": "2026-11-08",
-    "end": "2026-11-27"
-  },
   "longest_streak": {
-    "length": 20,
+    "length": 21,
     "start": "2026-11-08",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-10-09",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 73
+      "total": 74
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
