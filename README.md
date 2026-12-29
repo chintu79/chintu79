@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Shreekrishna Chinta — AI &amp; Data Science undergrad, full-stack builder"/>
+<img src="assets/hero.svg" width="100%" alt="Shreekrishna Chinta — AI &amp; Data Science, full-stack builder"/>
 
 <br/>
 
@@ -10,45 +10,22 @@
 <a href="mailto:shrikrishnachinta79@gmail.com"><b>email</b></a>
 </sub>
 
-</div>
+<br/><br/>
+
+<img src="assets/rule.svg" width="100%" alt=""/>
 
 <br/>
 
-### who i am
-
-i'm **shreekrishna** — an ai & data science undergrad at aissms ioit, pune, a full-stack builder, and a student-athlete.
-
-i like quiet focus, simple systems, and owning the whole loop — from data to the interface people actually use.
-
-<br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
-<br/>
-
-### how i think
-
-<div align="center">
-<img src="assets/thinking.svg" width="100%" alt="How I think: Observe, Question, Build, Ship — a calm continuous loop"/>
-</div>
+<img src="assets/thinking.svg" width="100%" alt="How I think: Observe, Question, Build, Ship — continuous loop"/>
 
 <br/>
 
-- **start with the problem.** tools come and go; clarity stays.
-- **stay curious.** break assumptions gently until things make sense.
-- **keep it simple.** if it's calm to use, it's probably built well.
+<img src="assets/rule.svg" width="100%" alt=""/>
 
 <br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
-<br/>
 
-### what's cooking
-
-<div align="center">
 <img src="assets/cooking.svg" width="100%" alt="What's cooking: argus, obsync-plugin, dryrun, mlops and deep learning"/>
-</div>
 
-<br/>
-
-<div align="center">
 <sub>
 <a href="https://github.com/chintu79/argus">argus</a> &nbsp;·&nbsp;
 <a href="https://github.com/chintu79/obsync-plugin">obsync-plugin</a> &nbsp;·&nbsp;
@@ -56,23 +33,20 @@ i like quiet focus, simple systems, and owning the whole loop — from data to t
 <a href="https://github.com/chintu79/promptocalypse">promptocalypse</a> &nbsp;·&nbsp;
 <a href="https://github.com/chintu79/devs_second_brain">devs_second_brain</a>
 </sub>
-</div>
+
+<br/><br/>
+
+<img src="assets/rule.svg" width="100%" alt=""/>
 
 <br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
-<br/>
 
-### stack
-
-`python` · `typescript` · `c++` · `react` · `next.js` · `three.js` · `fastapi` · `node.js` · `pytorch` · `scikit-learn` · `postgresql` · `docker` · `linux`
+<img src="assets/stack.svg" width="100%" alt="Tech stack: C++, Python, JavaScript, TypeScript, React, Next.js, Three.js, Tailwind, Node.js, FastAPI, PyTorch, scikit-learn, PostgreSQL, MongoDB, Docker, Linux"/>
 
 <br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
+
+<img src="assets/rule.svg" width="100%" alt=""/>
+
 <br/>
-
-### pulse
-
-<div align="center">
 
 <img src="assets/pulse.svg" width="100%" alt="Current streak, longest streak, contributions in the last year, active days — auto-refreshed daily"/>
 
@@ -82,6 +56,6 @@ i like quiet focus, simple systems, and owning the whole loop — from data to t
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Take it slow. Something good is cooking."/>
+<img src="assets/footer.svg" width="100%" alt="Take a breath. Something good is cooking."/>
 
 </div>

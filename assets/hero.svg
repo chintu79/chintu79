@@ -1,99 +1,337 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="Shreekrishna Chinta — AI &amp; Data Science undergrad, full-stack builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-label="Shreekrishna Chinta — AI &amp; Data Science undergrad, full-stack builder">
   <defs>
-    <radialGradient id="mistRight" cx="0.78" cy="0.48" r="0.48">
-      <stop offset="0" stop-color="#7EC8A0" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#4D8C6D" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#0C110F" stop-opacity="0"/>
+    <filter id="auroraBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <filter id="softBlurSmall" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#74C69D" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#4D9471" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#080D0B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="mistLeft" cx="0.18" cy="0.88" r="0.42">
-      <stop offset="0" stop-color="#4D8C6D" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#0C110F" stop-opacity="0"/>
+    <radialGradient id="dewHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A8DFC1" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#74C69D" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="waveStroke1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7EC8A0" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#7EC8A0" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#7EC8A0" stop-opacity="0"/>
+    <linearGradient id="waveFill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F7356" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#080D0B" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="waveStroke2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A8DFC1" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#A8DFC1" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#A8DFC1" stop-opacity="0"/>
+    <linearGradient id="waveFill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#74C69D" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#080D0B" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cardClip">
-      <rect width="880" height="272" rx="16"/>
+    <linearGradient id="waveLine1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#74C69D" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#74C69D" stop-opacity="0.45"/>
+      <stop offset="0.75" stop-color="#A8DFC1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#74C69D" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#233930" opacity="0.55"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect width="880" height="320" rx="18"/>
     </clipPath>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      @media (prefers-reduced-motion: reduce) {
-        .anim { display: none; }
-      }
+      @media (prefers-reduced-motion: reduce) { .anim { display: none; } }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Soft deep forest-charcoal canvas -->
-    <rect width="880" height="272" fill="#0C110F"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Velvety forest canvas -->
+    <rect width="880" height="320" fill="#080D0B"/>
 
-    <!-- Slow breathing sage mist -->
-    <rect width="880" height="272" fill="url(#mistRight)">
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="10s" repeatCount="indefinite"/>
-    </rect>
-    <rect width="880" height="272" fill="url(#mistLeft)">
-      <animate attributeName="opacity" values="0.8;0.45;0.8" dur="12s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Gentle drifting horizon waves at bottom (like calm breathing) -->
-    <g fill="none" stroke-linecap="round">
-      <path d="M -880 236 Q -660 212 -440 236 T 0 236 T 440 236 T 880 236 T 1320 236 T 1760 236" stroke="url(#waveStroke1)" stroke-width="1.5">
-        <animateTransform class="anim" attributeName="transform" type="translate" from="0 0" to="880 0" dur="18s" repeatCount="indefinite"/>
-      </path>
-      <path d="M -880 242 Q -660 260 -440 242 T 0 242 T 440 242 T 880 242 T 1320 242 T 1760 242" stroke="url(#waveStroke2)" stroke-width="1.2">
-        <animateTransform class="anim" attributeName="transform" type="translate" from="0 0" to="880 0" dur="24s" repeatCount="indefinite"/>
-      </path>
+    <!-- Drifting aurora depth orbs -->
+    <g filter="url(#auroraBlur)">
+      <ellipse cx="690" cy="150" rx="220" ry="130" fill="#1B513B" opacity="0.65">
+        <animate attributeName="cx" values="690;635;720;690" dur="28s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="150;120;178;150" dur="28s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.52;0.78;0.52" dur="14s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="190" cy="260" rx="180" ry="90" fill="#2F7356" opacity="0.28">
+        <animate attributeName="cx" values="190;260;160;190" dur="34s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.38;0.2" dur="17s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </ellipse>
     </g>
 
-    <!-- Top quiet status row -->
+    <!-- Subtle dot matrix -->
+    <rect width="880" height="320" fill="url(#dotGrid)"/>
+
+    <!-- Glacial rotating botanical orbital rings around constellation core (706, 152) -->
+    <g transform="translate(706, 152)" fill="none">
+      <circle r="134" stroke="#1E332A" stroke-width="1" stroke-dasharray="3 11">
+        <animateTransform class="anim" attributeName="transform" type="rotate" from="0" to="360" dur="96s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="98" stroke="#243F34" stroke-width="1" stroke-dasharray="18 28 4 28">
+        <animateTransform class="anim" attributeName="transform" type="rotate" from="360" to="0" dur="68s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="60" stroke="#2D5242" stroke-width="0.9" stroke-dasharray="2 7">
+        <animateTransform class="anim" attributeName="transform" type="rotate" from="0" to="360" dur="44s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Neural constellation edges -->
+    <g><line x1="706" y1="152" x2="642" y2="108" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="706" y1="152" x2="736" y2="86" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="706" y1="152" x2="652" y2="214" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="706" y1="152" x2="596" y2="162" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="706" y1="152" x2="686" y2="120" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="706" y1="152" x2="766" y2="162" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="642" y1="108" x2="736" y2="86" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="736" y1="86" x2="802" y2="118" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="802" y1="118" x2="812" y2="192" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="812" y1="192" x2="742" y2="228" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="742" y1="228" x2="652" y2="214" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="652" y1="214" x2="596" y2="162" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="596" y1="162" x2="642" y2="108" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="642" y1="108" x2="686" y2="120" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="686" y1="120" x2="736" y2="86" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="736" y1="86" x2="766" y2="162" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="766" y1="162" x2="802" y2="118" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="766" y1="162" x2="812" y2="192" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="766" y1="162" x2="742" y2="228" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="686" y1="120" x2="706" y2="152" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/><line x1="742" y1="228" x2="706" y2="152" stroke="#74C69D" stroke-width="1" stroke-opacity="0.24"/></g>
+
+    <!-- Flowing signal paths along constellation -->
+    <g class="anim">
+      <path d="M 596 162 L 642 108 L 686 120 L 706 152 L 766 162 L 802 118" fill="none" stroke="#A8DFC1" stroke-width="1.35" stroke-linecap="round"
+            pathLength="100" stroke-dasharray="14 86" opacity="0.72">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="11.0s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.88;1" dur="11.0s" begin="0.0s" repeatCount="indefinite"/>
+      </path>
+      <circle r="5.5" fill="url(#dewHalo)" opacity="0">
+        <animateMotion dur="11.0s" begin="0.0s" repeatCount="indefinite" path="M 596 162 L 642 108 L 686 120 L 706 152 L 766 162 L 802 118"/>
+        <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.9;1" dur="11.0s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.9" fill="#D8F3E5" opacity="0">
+        <animateMotion dur="11.0s" begin="0.0s" repeatCount="indefinite" path="M 596 162 L 642 108 L 686 120 L 706 152 L 766 162 L 802 118"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="11.0s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M 652 214 L 706 152 L 736 86 L 802 118 L 812 192 L 742 228" fill="none" stroke="#74C69D" stroke-width="1.35" stroke-linecap="round"
+            pathLength="100" stroke-dasharray="14 86" opacity="0.72">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="13.0s" begin="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.88;1" dur="13.0s" begin="3.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="5.5" fill="url(#dewHalo)" opacity="0">
+        <animateMotion dur="13.0s" begin="3.2s" repeatCount="indefinite" path="M 652 214 L 706 152 L 736 86 L 802 118 L 812 192 L 742 228"/>
+        <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.9;1" dur="13.0s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.9" fill="#D8F3E5" opacity="0">
+        <animateMotion dur="13.0s" begin="3.2s" repeatCount="indefinite" path="M 652 214 L 706 152 L 736 86 L 802 118 L 812 192 L 742 228"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="13.0s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M 642 108 L 706 152 L 742 228 L 812 192 L 766 162 L 736 86" fill="none" stroke="#D8F3E5" stroke-width="1.35" stroke-linecap="round"
+            pathLength="100" stroke-dasharray="14 86" opacity="0.72">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="14.5s" begin="6.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.88;1" dur="14.5s" begin="6.4s" repeatCount="indefinite"/>
+      </path>
+      <circle r="5.5" fill="url(#dewHalo)" opacity="0">
+        <animateMotion dur="14.5s" begin="6.4s" repeatCount="indefinite" path="M 642 108 L 706 152 L 742 228 L 812 192 L 766 162 L 736 86"/>
+        <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.9;1" dur="14.5s" begin="6.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.9" fill="#D8F3E5" opacity="0">
+        <animateMotion dur="14.5s" begin="6.4s" repeatCount="indefinite" path="M 642 108 L 706 152 L 742 228 L 812 192 L 766 162 L 736 86"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="14.5s" begin="6.4s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M 812 192 L 766 162 L 706 152 L 596 162 L 642 108 L 736 86" fill="none" stroke="#A8DFC1" stroke-width="1.35" stroke-linecap="round"
+            pathLength="100" stroke-dasharray="14 86" opacity="0.72">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="12.5s" begin="8.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.88;1" dur="12.5s" begin="8.8s" repeatCount="indefinite"/>
+      </path>
+      <circle r="5.5" fill="url(#dewHalo)" opacity="0">
+        <animateMotion dur="12.5s" begin="8.8s" repeatCount="indefinite" path="M 812 192 L 766 162 L 706 152 L 596 162 L 642 108 L 736 86"/>
+        <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.9;1" dur="12.5s" begin="8.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.9" fill="#D8F3E5" opacity="0">
+        <animateMotion dur="12.5s" begin="8.8s" repeatCount="indefinite" path="M 812 192 L 766 162 L 706 152 L 596 162 L 642 108 L 736 86"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="12.5s" begin="8.8s" repeatCount="indefinite"/>
+      </circle></g>
+
+    <!-- Constellation nodes -->
+    <g>
+      <circle cx="706" cy="152" r="22" fill="url(#coreGlow)">
+        <animate attributeName="r" values="18;28;18" dur="7s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="7s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="706" cy="152" r="6.2" fill="none" stroke="#74C69D" stroke-width="1.2" opacity="0.6">
+        <animate attributeName="r" values="6;36" dur="8s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;0" dur="8s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="706" cy="152" r="6.2" fill="none" stroke="#A8DFC1" stroke-width="1" opacity="0.45">
+        <animate attributeName="r" values="6;36" dur="8s" begin="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0" dur="8s" begin="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="706" cy="152" r="6.2" fill="#A8DFC1"/>
+      <circle cx="706" cy="152" r="2.6" fill="#D8F3E5"/>
+      <circle cx="642" cy="108" r="7.6" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.6s" begin="0.7s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="642" cy="108" r="3.6" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="6.6s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="642" cy="108" r="1.5" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="6.6s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="736" cy="86" r="8.0" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="7.7s" begin="1.4s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="736" cy="86" r="4.0" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="7.7s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="736" cy="86" r="1.7" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="7.7s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="802" cy="118" r="7.4" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="8.8s" begin="2.1s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="802" cy="118" r="3.4" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="8.8s" begin="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="802" cy="118" r="1.4" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="8.8s" begin="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="812" cy="192" r="7.8" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.5s" begin="2.8s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="812" cy="192" r="3.8" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="5.5s" begin="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="812" cy="192" r="1.6" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="5.5s" begin="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="742" cy="228" r="7.5" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.6s" begin="3.5s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="742" cy="228" r="3.5" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="6.6s" begin="3.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="742" cy="228" r="1.5" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="6.6s" begin="3.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="652" cy="214" r="7.7" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="7.7s" begin="4.2s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="652" cy="214" r="3.7" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="7.7s" begin="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="652" cy="214" r="1.6" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="7.7s" begin="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="596" cy="162" r="7.2" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="8.8s" begin="4.9s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="596" cy="162" r="3.2" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="8.8s" begin="4.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="596" cy="162" r="1.3" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="8.8s" begin="4.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="686" cy="120" r="6.5" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="5.5s" begin="5.6s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="686" cy="120" r="2.5" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="5.5s" begin="5.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="686" cy="120" r="1.1" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="5.5s" begin="5.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="766" cy="162" r="6.8" fill="#74C69D" opacity="0.08">
+        <animate attributeName="opacity" values="0.05;0.24;0.05" dur="6.6s" begin="6.3s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="766" cy="162" r="2.8" fill="#101A16" stroke="#74C69D" stroke-width="1.3">
+        <animate attributeName="stroke" values="#4D9471;#A8DFC1;#4D9471" dur="6.6s" begin="6.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="766" cy="162" r="1.2" fill="#A8DFC1">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="6.6s" begin="6.3s" repeatCount="indefinite"/>
+      </circle></g>
+
+    <!-- Floating ambient motes -->
+    <g class="anim">
+      <circle r="1.8" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="14s" begin="0.0s" repeatCount="indefinite"
+          path="M 110 290 C 128 265, 94 215, 116 180"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="14s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.4" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="17s" begin="3.1s" repeatCount="indefinite"
+          path="M 260 300 C 278 278, 244 228, 266 195"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="17s" begin="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.0" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="15s" begin="6.0s" repeatCount="indefinite"
+          path="M 430 292 C 448 258, 414 208, 436 165"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="15s" begin="6.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.6" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="19s" begin="1.5s" repeatCount="indefinite"
+          path="M 540 295 C 558 238, 524 188, 546 120"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="19s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.9" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="16s" begin="4.8s" repeatCount="indefinite"
+          path="M 650 295 C 668 225, 634 175, 656 95"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="16s" begin="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.5" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="18s" begin="8.2s" repeatCount="indefinite"
+          path="M 780 290 C 798 219, 764 169, 786 88"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="18s" begin="8.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.7" fill="#A8DFC1" opacity="0" filter="url(#softBlurSmall)">
+        <animateMotion dur="13s" begin="2.4s" repeatCount="indefinite"
+          path="M 835 298 C 853 249, 819 199, 841 140"/>
+        <animate attributeName="opacity" values="0;0.55;0.35;0" keyTimes="0;0.2;0.75;1" dur="13s" begin="2.4s" repeatCount="indefinite"/>
+      </circle></g>
+
+    <!-- Layered parallax breathing horizon waves -->
+    <g>
+      <g>
+        <path d="M -880.0 278.0 Q -880.0 278.0 -858.0 280.5 Q -836.0 282.9 -814.0 285.2 Q -792.0 287.4 -770.0 289.2 Q -748.0 290.9 -726.0 292.1 Q -704.0 293.2 -682.0 293.6 Q -660.0 294.0 -638.0 293.6 Q -616.0 293.2 -594.0 292.1 Q -572.0 290.9 -550.0 289.2 Q -528.0 287.4 -506.0 285.2 Q -484.0 282.9 -462.0 280.5 Q -440.0 278.0 -418.0 275.5 Q -396.0 273.1 -374.0 270.8 Q -352.0 268.6 -330.0 266.8 Q -308.0 265.1 -286.0 263.9 Q -264.0 262.8 -242.0 262.4 Q -220.0 262.0 -198.0 262.4 Q -176.0 262.8 -154.0 263.9 Q -132.0 265.1 -110.0 266.8 Q -88.0 268.6 -66.0 270.8 Q -44.0 273.1 -22.0 275.5 Q 0.0 278.0 22.0 280.5 Q 44.0 282.9 66.0 285.2 Q 88.0 287.4 110.0 289.2 Q 132.0 290.9 154.0 292.1 Q 176.0 293.2 198.0 293.6 Q 220.0 294.0 242.0 293.6 Q 264.0 293.2 286.0 292.1 Q 308.0 290.9 330.0 289.2 Q 352.0 287.4 374.0 285.2 Q 396.0 282.9 418.0 280.5 Q 440.0 278.0 462.0 275.5 Q 484.0 273.1 506.0 270.8 Q 528.0 268.6 550.0 266.8 Q 572.0 265.1 594.0 263.9 Q 616.0 262.8 638.0 262.4 Q 660.0 262.0 682.0 262.4 Q 704.0 262.8 726.0 263.9 Q 748.0 265.1 770.0 266.8 Q 792.0 268.6 814.0 270.8 Q 836.0 273.1 858.0 275.5 Q 880.0 278.0 902.0 280.5 Q 924.0 282.9 946.0 285.2 Q 968.0 287.4 990.0 289.2 Q 1012.0 290.9 1034.0 292.1 Q 1056.0 293.2 1078.0 293.6 Q 1100.0 294.0 1122.0 293.6 Q 1144.0 293.2 1166.0 292.1 Q 1188.0 290.9 1210.0 289.2 Q 1232.0 287.4 1254.0 285.2 Q 1276.0 282.9 1298.0 280.5 Q 1320.0 278.0 1342.0 275.5 Q 1364.0 273.1 1386.0 270.8 Q 1408.0 268.6 1430.0 266.8 Q 1452.0 265.1 1474.0 263.9 Q 1496.0 262.8 1518.0 262.4 Q 1540.0 262.0 1562.0 262.4 Q 1584.0 262.8 1606.0 263.9 Q 1628.0 265.1 1650.0 266.8 Q 1672.0 268.6 1694.0 270.8 Q 1716.0 273.1 1738.0 275.5 T 1760.0 278.0 L 1760 340 L -880 340 Z" fill="url(#waveFill1)"/>
+        <path d="M -880.0 278.0 Q -880.0 278.0 -858.0 280.5 Q -836.0 282.9 -814.0 285.2 Q -792.0 287.4 -770.0 289.2 Q -748.0 290.9 -726.0 292.1 Q -704.0 293.2 -682.0 293.6 Q -660.0 294.0 -638.0 293.6 Q -616.0 293.2 -594.0 292.1 Q -572.0 290.9 -550.0 289.2 Q -528.0 287.4 -506.0 285.2 Q -484.0 282.9 -462.0 280.5 Q -440.0 278.0 -418.0 275.5 Q -396.0 273.1 -374.0 270.8 Q -352.0 268.6 -330.0 266.8 Q -308.0 265.1 -286.0 263.9 Q -264.0 262.8 -242.0 262.4 Q -220.0 262.0 -198.0 262.4 Q -176.0 262.8 -154.0 263.9 Q -132.0 265.1 -110.0 266.8 Q -88.0 268.6 -66.0 270.8 Q -44.0 273.1 -22.0 275.5 Q 0.0 278.0 22.0 280.5 Q 44.0 282.9 66.0 285.2 Q 88.0 287.4 110.0 289.2 Q 132.0 290.9 154.0 292.1 Q 176.0 293.2 198.0 293.6 Q 220.0 294.0 242.0 293.6 Q 264.0 293.2 286.0 292.1 Q 308.0 290.9 330.0 289.2 Q 352.0 287.4 374.0 285.2 Q 396.0 282.9 418.0 280.5 Q 440.0 278.0 462.0 275.5 Q 484.0 273.1 506.0 270.8 Q 528.0 268.6 550.0 266.8 Q 572.0 265.1 594.0 263.9 Q 616.0 262.8 638.0 262.4 Q 660.0 262.0 682.0 262.4 Q 704.0 262.8 726.0 263.9 Q 748.0 265.1 770.0 266.8 Q 792.0 268.6 814.0 270.8 Q 836.0 273.1 858.0 275.5 Q 880.0 278.0 902.0 280.5 Q 924.0 282.9 946.0 285.2 Q 968.0 287.4 990.0 289.2 Q 1012.0 290.9 1034.0 292.1 Q 1056.0 293.2 1078.0 293.6 Q 1100.0 294.0 1122.0 293.6 Q 1144.0 293.2 1166.0 292.1 Q 1188.0 290.9 1210.0 289.2 Q 1232.0 287.4 1254.0 285.2 Q 1276.0 282.9 1298.0 280.5 Q 1320.0 278.0 1342.0 275.5 Q 1364.0 273.1 1386.0 270.8 Q 1408.0 268.6 1430.0 266.8 Q 1452.0 265.1 1474.0 263.9 Q 1496.0 262.8 1518.0 262.4 Q 1540.0 262.0 1562.0 262.4 Q 1584.0 262.8 1606.0 263.9 Q 1628.0 265.1 1650.0 266.8 Q 1672.0 268.6 1694.0 270.8 Q 1716.0 273.1 1738.0 275.5 T 1760.0 278.0" fill="none" stroke="#74C69D" stroke-width="1" opacity="0.24"/>
+        <animateTransform class="anim" attributeName="transform" type="translate" from="0 0" to="880 0" dur="22s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <path d="M -880.0 286.0 Q -880.0 286.0 -858.0 287.9 Q -836.0 289.7 -814.0 291.4 Q -792.0 293.1 -770.0 294.4 Q -748.0 295.7 -726.0 296.6 Q -704.0 297.4 -682.0 297.7 Q -660.0 298.0 -638.0 297.7 Q -616.0 297.4 -594.0 296.6 Q -572.0 295.7 -550.0 294.4 Q -528.0 293.1 -506.0 291.4 Q -484.0 289.7 -462.0 287.9 Q -440.0 286.0 -418.0 284.1 Q -396.0 282.3 -374.0 280.6 Q -352.0 278.9 -330.0 277.6 Q -308.0 276.3 -286.0 275.4 Q -264.0 274.6 -242.0 274.3 Q -220.0 274.0 -198.0 274.3 Q -176.0 274.6 -154.0 275.4 Q -132.0 276.3 -110.0 277.6 Q -88.0 278.9 -66.0 280.6 Q -44.0 282.3 -22.0 284.1 Q 0.0 286.0 22.0 287.9 Q 44.0 289.7 66.0 291.4 Q 88.0 293.1 110.0 294.4 Q 132.0 295.7 154.0 296.6 Q 176.0 297.4 198.0 297.7 Q 220.0 298.0 242.0 297.7 Q 264.0 297.4 286.0 296.6 Q 308.0 295.7 330.0 294.4 Q 352.0 293.1 374.0 291.4 Q 396.0 289.7 418.0 287.9 Q 440.0 286.0 462.0 284.1 Q 484.0 282.3 506.0 280.6 Q 528.0 278.9 550.0 277.6 Q 572.0 276.3 594.0 275.4 Q 616.0 274.6 638.0 274.3 Q 660.0 274.0 682.0 274.3 Q 704.0 274.6 726.0 275.4 Q 748.0 276.3 770.0 277.6 Q 792.0 278.9 814.0 280.6 Q 836.0 282.3 858.0 284.1 Q 880.0 286.0 902.0 287.9 Q 924.0 289.7 946.0 291.4 Q 968.0 293.1 990.0 294.4 Q 1012.0 295.7 1034.0 296.6 Q 1056.0 297.4 1078.0 297.7 Q 1100.0 298.0 1122.0 297.7 Q 1144.0 297.4 1166.0 296.6 Q 1188.0 295.7 1210.0 294.4 Q 1232.0 293.1 1254.0 291.4 Q 1276.0 289.7 1298.0 287.9 Q 1320.0 286.0 1342.0 284.1 Q 1364.0 282.3 1386.0 280.6 Q 1408.0 278.9 1430.0 277.6 Q 1452.0 276.3 1474.0 275.4 Q 1496.0 274.6 1518.0 274.3 Q 1540.0 274.0 1562.0 274.3 Q 1584.0 274.6 1606.0 275.4 Q 1628.0 276.3 1650.0 277.6 Q 1672.0 278.9 1694.0 280.6 Q 1716.0 282.3 1738.0 284.1 T 1760.0 286.0 L 1760 340 L -880 340 Z" fill="url(#waveFill2)"/>
+        <path d="M -880.0 286.0 Q -880.0 286.0 -858.0 287.9 Q -836.0 289.7 -814.0 291.4 Q -792.0 293.1 -770.0 294.4 Q -748.0 295.7 -726.0 296.6 Q -704.0 297.4 -682.0 297.7 Q -660.0 298.0 -638.0 297.7 Q -616.0 297.4 -594.0 296.6 Q -572.0 295.7 -550.0 294.4 Q -528.0 293.1 -506.0 291.4 Q -484.0 289.7 -462.0 287.9 Q -440.0 286.0 -418.0 284.1 Q -396.0 282.3 -374.0 280.6 Q -352.0 278.9 -330.0 277.6 Q -308.0 276.3 -286.0 275.4 Q -264.0 274.6 -242.0 274.3 Q -220.0 274.0 -198.0 274.3 Q -176.0 274.6 -154.0 275.4 Q -132.0 276.3 -110.0 277.6 Q -88.0 278.9 -66.0 280.6 Q -44.0 282.3 -22.0 284.1 Q 0.0 286.0 22.0 287.9 Q 44.0 289.7 66.0 291.4 Q 88.0 293.1 110.0 294.4 Q 132.0 295.7 154.0 296.6 Q 176.0 297.4 198.0 297.7 Q 220.0 298.0 242.0 297.7 Q 264.0 297.4 286.0 296.6 Q 308.0 295.7 330.0 294.4 Q 352.0 293.1 374.0 291.4 Q 396.0 289.7 418.0 287.9 Q 440.0 286.0 462.0 284.1 Q 484.0 282.3 506.0 280.6 Q 528.0 278.9 550.0 277.6 Q 572.0 276.3 594.0 275.4 Q 616.0 274.6 638.0 274.3 Q 660.0 274.0 682.0 274.3 Q 704.0 274.6 726.0 275.4 Q 748.0 276.3 770.0 277.6 Q 792.0 278.9 814.0 280.6 Q 836.0 282.3 858.0 284.1 Q 880.0 286.0 902.0 287.9 Q 924.0 289.7 946.0 291.4 Q 968.0 293.1 990.0 294.4 Q 1012.0 295.7 1034.0 296.6 Q 1056.0 297.4 1078.0 297.7 Q 1100.0 298.0 1122.0 297.7 Q 1144.0 297.4 1166.0 296.6 Q 1188.0 295.7 1210.0 294.4 Q 1232.0 293.1 1254.0 291.4 Q 1276.0 289.7 1298.0 287.9 Q 1320.0 286.0 1342.0 284.1 Q 1364.0 282.3 1386.0 280.6 Q 1408.0 278.9 1430.0 277.6 Q 1452.0 276.3 1474.0 275.4 Q 1496.0 274.6 1518.0 274.3 Q 1540.0 274.0 1562.0 274.3 Q 1584.0 274.6 1606.0 275.4 Q 1628.0 276.3 1650.0 277.6 Q 1672.0 278.9 1694.0 280.6 Q 1716.0 282.3 1738.0 284.1 T 1760.0 286.0" fill="none" stroke="url(#waveLine1)" stroke-width="1.3" opacity="0.72"/>
+        <animateTransform class="anim" attributeName="transform" type="translate" from="880 0" to="0 0" dur="30s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <path d="M -880.0 294.0 Q -880.0 294.0 -858.0 295.4 Q -836.0 296.8 -814.0 298.0 Q -792.0 299.3 -770.0 300.3 Q -748.0 301.3 -726.0 301.9 Q -704.0 302.6 -682.0 302.8 Q -660.0 303.0 -638.0 302.8 Q -616.0 302.6 -594.0 301.9 Q -572.0 301.3 -550.0 300.3 Q -528.0 299.3 -506.0 298.0 Q -484.0 296.8 -462.0 295.4 Q -440.0 294.0 -418.0 292.6 Q -396.0 291.2 -374.0 290.0 Q -352.0 288.7 -330.0 287.7 Q -308.0 286.7 -286.0 286.1 Q -264.0 285.4 -242.0 285.2 Q -220.0 285.0 -198.0 285.2 Q -176.0 285.4 -154.0 286.1 Q -132.0 286.7 -110.0 287.7 Q -88.0 288.7 -66.0 290.0 Q -44.0 291.2 -22.0 292.6 Q 0.0 294.0 22.0 295.4 Q 44.0 296.8 66.0 298.0 Q 88.0 299.3 110.0 300.3 Q 132.0 301.3 154.0 301.9 Q 176.0 302.6 198.0 302.8 Q 220.0 303.0 242.0 302.8 Q 264.0 302.6 286.0 301.9 Q 308.0 301.3 330.0 300.3 Q 352.0 299.3 374.0 298.0 Q 396.0 296.8 418.0 295.4 Q 440.0 294.0 462.0 292.6 Q 484.0 291.2 506.0 290.0 Q 528.0 288.7 550.0 287.7 Q 572.0 286.7 594.0 286.1 Q 616.0 285.4 638.0 285.2 Q 660.0 285.0 682.0 285.2 Q 704.0 285.4 726.0 286.1 Q 748.0 286.7 770.0 287.7 Q 792.0 288.7 814.0 290.0 Q 836.0 291.2 858.0 292.6 Q 880.0 294.0 902.0 295.4 Q 924.0 296.8 946.0 298.0 Q 968.0 299.3 990.0 300.3 Q 1012.0 301.3 1034.0 301.9 Q 1056.0 302.6 1078.0 302.8 Q 1100.0 303.0 1122.0 302.8 Q 1144.0 302.6 1166.0 301.9 Q 1188.0 301.3 1210.0 300.3 Q 1232.0 299.3 1254.0 298.0 Q 1276.0 296.8 1298.0 295.4 Q 1320.0 294.0 1342.0 292.6 Q 1364.0 291.2 1386.0 290.0 Q 1408.0 288.7 1430.0 287.7 Q 1452.0 286.7 1474.0 286.1 Q 1496.0 285.4 1518.0 285.2 Q 1540.0 285.0 1562.0 285.2 Q 1584.0 285.4 1606.0 286.1 Q 1628.0 286.7 1650.0 287.7 Q 1672.0 288.7 1694.0 290.0 Q 1716.0 291.2 1738.0 292.6 T 1760.0 294.0" fill="none" stroke="#A8DFC1" stroke-width="0.9" opacity="0.22"/>
+        <animateTransform class="anim" attributeName="transform" type="translate" from="0 0" to="880 0" dur="38s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- Top status row -->
     <g transform="translate(48, 56)">
-      <rect x="0" y="-13" width="136" height="26" rx="13" fill="#121B17" stroke="#22332C" stroke-width="1"/>
-      <circle cx="17" cy="0" r="3.6" fill="#7EC8A0">
-        <animate attributeName="opacity" values="0.5;1;0.5" dur="4.5s" repeatCount="indefinite"/>
+      <rect x="0" y="-14" width="138" height="28" rx="14" fill="#101A16" fill-opacity="0.88" stroke="#253D33" stroke-width="1"/>
+      <circle cx="18" cy="0" r="3.6" fill="#74C69D">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="4.5s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
       </circle>
-      <circle class="anim" cx="17" cy="0" r="3.6" fill="none" stroke="#7EC8A0" stroke-width="1">
-        <animate attributeName="r" values="3.6;10" dur="4.5s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.55;0" dur="4.5s" repeatCount="indefinite"/>
+      <circle class="anim" cx="18" cy="0" r="3.6" fill="none" stroke="#A8DFC1" stroke-width="1">
+        <animate attributeName="r" values="3.6;11" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="4.5s" repeatCount="indefinite"/>
       </circle>
-      <text x="31" y="4" class="mono" font-size="11" fill="#A8DFC1" letter-spacing="0.4">still cooking</text>
+      <text x="32" y="4" class="mono" font-size="11" fill="#A8DFC1" letter-spacing="0.4">still cooking</text>
     </g>
-    <text x="832" y="60" class="mono" font-size="10.5" fill="#5A6F64" text-anchor="end">pune · 18.52°n 73.85°e</text>
-
-    <!-- Wordmark -->
-    <text x="46" y="132" class="sans" font-weight="700" font-size="48" letter-spacing="-0.6" fill="#E2EBE6">Shreekrishna <tspan fill="#7EC8A0">Chinta</tspan></text>
-
-    <!-- Calm subtitle -->
-    <text x="48" y="164" class="mono" font-size="13" fill="#8FA398">ai &amp; data science undergrad  ·  full-stack builder  ·  student-athlete</text>
-
-    <!-- Slow rotating quiet lines (first line visible for static fallback) -->
-    <g class="sans" font-size="17" font-weight="400" fill="#B8C9C0">
-      <text x="48" y="205">
-        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;1" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="18s" repeatCount="indefinite"/>
-        building slowly, with care<tspan fill="#7EC8A0">.</tspan>
-      </text>
-      <text x="48" y="205" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0" keyTimes="0;0.24;0.29;0.45;0.50;0.70;0.75;0.95;1" dur="18s" repeatCount="indefinite"/>
-        simple ideas, steady progress<tspan fill="#7EC8A0">.</tspan>
-      </text>
-      <text x="48" y="205" opacity="0">
-        <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0" keyTimes="0;0.24;0.29;0.49;0.54;0.70;0.75;0.95;1" dur="18s" repeatCount="indefinite"/>
-        quiet work speaks the longest<tspan fill="#7EC8A0">.</tspan>
-      </text>
-      <text x="48" y="205" opacity="0">
-        <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0" keyTimes="0;0.24;0.29;0.49;0.54;0.74;0.79;0.95;1" dur="18s" repeatCount="indefinite"/>
-        something thoughtful is growing here<tspan fill="#7EC8A0">.</tspan>
-      </text>
+    <g transform="translate(652, 56)">
+      <rect x="0" y="-14" width="180" height="28" rx="14" fill="#101A16" fill-opacity="0.82" stroke="#1D3028" stroke-width="1"/>
+      <text x="90" y="4" class="mono" font-size="10.2" fill="#8FA69A" text-anchor="middle">pune · 18.52°n 73.85°e</text>
     </g>
 
-    <!-- Soft outer border -->
-    <rect x="0.5" y="0.5" width="879" height="271" rx="16" fill="none" stroke="#1E2C26"/>
+    <!-- Hero wordmark (protected left safe-zone, crisp contrast) -->
+    <text x="46" y="136" class="sans" font-weight="700" font-size="46" letter-spacing="-0.8" fill="#E8F1EC">Shreekrishna</text>
+    <text x="46" y="186" class="sans" font-weight="700" font-size="46" letter-spacing="-0.8" fill="#74C69D">Chinta<tspan fill="#A8DFC1">.</tspan></text>
+
+    <!-- Calm identity line -->
+    <text x="48" y="218" class="mono" font-size="12.5" fill="#8FA69A">ai &amp; data science  ·  full-stack  ·  student-athlete</text>
+
+    <!-- Rotating quiet tagline (first line starts visible) -->
+    <g class="sans" font-size="15.5" font-weight="400" fill="#A8DFC1">
+      <text x="48" y="250" opacity="1">
+        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;1" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="20s" repeatCount="indefinite"/>
+        building quietly. letting the work breathe.
+      </text>
+      <text x="48" y="250" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0" keyTimes="0;0.24;0.29;0.45;0.50;0.70;0.75;0.95;1" dur="20s" repeatCount="indefinite"/>
+        simple systems, thoughtful interfaces.
+      </text>
+      <text x="48" y="250" opacity="0">
+        <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0" keyTimes="0;0.24;0.29;0.49;0.54;0.70;0.75;0.95;1" dur="20s" repeatCount="indefinite"/>
+        something calm is growing here.
+      </text>
+      <text x="48" y="250" opacity="0">
+        <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0" keyTimes="0;0.24;0.29;0.49;0.54;0.74;0.79;0.95;1" dur="20s" repeatCount="indefinite"/>
+        curious minds stay unhurried.
+      </text>
+    </g>
+
+    <!-- Crisp subtle glass border -->
+    <rect x="0.5" y="0.5" width="879" height="319" rx="18" fill="none" stroke="#1D3028"/>
   </g>
 </svg>
