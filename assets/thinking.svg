@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="880" height="248" role="img" aria-label="How I think: Observe, Question, Build, Ship — a continuous loop">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="How I think: Observe, Question, Build, Ship — a calm continuous loop">
   <defs>
-    <radialGradient id="pulseGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#E87536" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#E87536" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="loopGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#70D6A1" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#70D6A1" stop-opacity="0"/>
+    <radialGradient id="softDot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7EC8A0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#7EC8A0" stop-opacity="0"/>
     </radialGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -18,131 +14,101 @@
   </defs>
 
   <!-- Container -->
-  <rect width="880" height="248" rx="12" fill="#0B0D10"/>
-  <rect x="0.5" y="0.5" width="879" height="247" rx="12" fill="none" stroke="#1F2733"/>
+  <rect width="880" height="236" rx="14" fill="#0C110F"/>
+  <rect x="0.5" y="0.5" width="879" height="235" rx="14" fill="none" stroke="#1E2C26"/>
 
-  <!-- Header bar -->
-  <line x1="0" y1="38" x2="880" y2="38" stroke="#1F2733"/>
-  <circle cx="22" cy="19" r="4.5" fill="#FF5F57"/>
-  <circle cx="38" cy="19" r="4.5" fill="#FEBC2E"/>
-  <circle cx="54" cy="19" r="4.5" fill="#28C840"/>
-  <text x="440" y="23" class="mono" font-size="11.5" fill="#A1A1AA" text-anchor="middle">~/mindset — the loop</text>
-  <circle cx="792" cy="19" r="3" fill="#70D6A1">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  <!-- Calm header bar (monochrome sage dots, no harsh traffic lights) -->
+  <line x1="0" y1="38" x2="880" y2="38" stroke="#1A2621"/>
+  <circle cx="24" cy="19" r="4" fill="#243A30"/>
+  <circle cx="38" cy="19" r="4" fill="#365949"/>
+  <circle cx="52" cy="19" r="4" fill="#5BA882"/>
+  <text x="440" y="23" class="mono" font-size="11.5" fill="#8FA398" text-anchor="middle">how i think</text>
+  <circle cx="786" cy="19" r="2.8" fill="#7EC8A0">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="5s" repeatCount="indefinite"/>
   </circle>
-  <text x="802" y="23" class="mono" font-size="10" fill="#70D6A1" letter-spacing="1">RUNNING</text>
+  <text x="796" y="22.5" class="mono" font-size="10" fill="#7EC8A0">steady loop</text>
 
-  <!-- Connecting forward rails -->
-  <line x1="211" y1="118" x2="241" y2="118" stroke="#2A3444" stroke-width="1.5"/>
-  <line x1="425" y1="118" x2="455" y2="118" stroke="#2A3444" stroke-width="1.5"/>
-  <line x1="639" y1="118" x2="669" y2="118" stroke="#2A3444" stroke-width="1.5"/>
+  <!-- Forward rails -->
+  <line x1="211" y1="114" x2="241" y2="114" stroke="#283C33" stroke-width="1.2"/>
+  <line x1="425" y1="114" x2="455" y2="114" stroke="#283C33" stroke-width="1.2"/>
+  <line x1="639" y1="114" x2="669" y2="114" stroke="#283C33" stroke-width="1.2"/>
+  <path d="M 235 110 L 241 114 L 235 118" fill="none" stroke="#4D8C6D" stroke-width="1.2"/>
+  <path d="M 449 110 L 455 114 L 449 118" fill="none" stroke="#4D8C6D" stroke-width="1.2"/>
+  <path d="M 663 110 L 669 114 L 663 118" fill="none" stroke="#4D8C6D" stroke-width="1.2"/>
 
-  <!-- Arrowheads -->
-  <path d="M 235 114 L 241 118 L 235 122" fill="none" stroke="#3F4D63" stroke-width="1.5"/>
-  <path d="M 449 114 L 455 118 L 449 122" fill="none" stroke="#3F4D63" stroke-width="1.5"/>
-  <path d="M 663 114 L 669 118 L 663 122" fill="none" stroke="#3F4D63" stroke-width="1.5"/>
+  <!-- Return loop path -->
+  <path d="M 761 168 V 196 Q 761 204 753 204 H 127 Q 119 204 119 196 V 170" fill="none" stroke="#21312A" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <path d="M 115 176 L 119 169 L 123 176" fill="none" stroke="#5BA882" stroke-width="1.2" opacity="0.7"/>
+  <rect x="378" y="194" width="124" height="19" rx="9" fill="#0C110F"/>
+  <text x="440" y="207" class="mono" font-size="10" fill="#5A6F64" text-anchor="middle" letter-spacing="0.6">repeat gently</text>
 
-  <!-- Feedback return loop path -->
-  <path id="returnLoop" d="M 761 174 V 206 Q 761 214 753 214 H 127 Q 119 214 119 206 V 176" fill="none" stroke="#22303C" stroke-width="1.2" stroke-dasharray="4 5"/>
-  <path d="M 115 182 L 119 175 L 123 182" fill="none" stroke="#70D6A1" stroke-width="1.3" opacity="0.7"/>
-  <rect x="366" y="204" width="148" height="19" rx="9" fill="#0B0D10"/>
-  <text x="440" y="217" class="mono" font-size="10" fill="#5A6577" text-anchor="middle" letter-spacing="1.2">ITERATE UNTIL SHARP</text>
-
-  <!-- Step 01: OBSERVE -->
-  <g transform="translate(27, 66)">
-    <rect width="184" height="106" rx="10" fill="#11151C" stroke="#1F2733"/>
-    <rect width="184" height="106" rx="10" fill="none" stroke="#E87536" stroke-width="1.4" opacity="0.15">
-      <animate attributeName="opacity" values="0.9;0.9;0.15;0.15;0.15;0.15" keyTimes="0;0.18;0.25;0.75;0.95;1" dur="8s" repeatCount="indefinite"/>
+  <!-- Step 01: Observe -->
+  <g transform="translate(27, 62)">
+    <rect width="184" height="104" rx="12" fill="#111916" stroke="#1E2C26"/>
+    <rect width="184" height="104" rx="12" fill="none" stroke="#7EC8A0" stroke-width="1.2" opacity="0.12">
+      <animate attributeName="opacity" values="0.75;0.75;0.12;0.12;0.12;0.12" keyTimes="0;0.18;0.27;0.75;0.95;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <rect x="16" y="0" width="152" height="2.5" rx="1.25" fill="#E87536" opacity="0.35">
-      <animate attributeName="opacity" values="1;1;0.2;0.2;0.2;0.2" keyTimes="0;0.18;0.25;0.75;0.95;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="20" y="0" width="144" height="2" rx="1" fill="#7EC8A0" opacity="0.2">
+      <animate attributeName="opacity" values="0.9;0.9;0.18;0.18;0.18;0.18" keyTimes="0;0.18;0.27;0.75;0.95;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <text x="18" y="30" class="mono" font-size="11" fill="#E87536" letter-spacing="1.2">01</text>
-    <text x="18" y="57" class="sans" font-size="17" font-weight="700" fill="#E8EAED">Observe</text>
-    <text x="18" y="79" class="mono" font-size="11" fill="#A1A1AA">spot real friction</text>
-    <text x="18" y="95" class="mono" font-size="10" fill="#5A6577">problem before tools</text>
+    <text x="20" y="29" class="mono" font-size="11" fill="#5BA882">01</text>
+    <text x="20" y="56" class="sans" font-size="17" font-weight="600" fill="#E2EBE6">Observe</text>
+    <text x="20" y="77" class="mono" font-size="11" fill="#8FA398">notice real friction</text>
+    <text x="20" y="92" class="mono" font-size="10" fill="#5A6F64">problem before tools</text>
   </g>
 
-  <!-- Step 02: QUESTION -->
-  <g transform="translate(241, 66)">
-    <rect width="184" height="106" rx="10" fill="#11151C" stroke="#1F2733"/>
-    <rect width="184" height="106" rx="10" fill="none" stroke="#E87536" stroke-width="1.4" opacity="0.15">
-      <animate attributeName="opacity" values="0.15;0.15;0.9;0.9;0.15;0.15" keyTimes="0;0.22;0.27;0.43;0.50;1" dur="8s" repeatCount="indefinite"/>
+  <!-- Step 02: Question -->
+  <g transform="translate(241, 62)">
+    <rect width="184" height="104" rx="12" fill="#111916" stroke="#1E2C26"/>
+    <rect width="184" height="104" rx="12" fill="none" stroke="#7EC8A0" stroke-width="1.2" opacity="0.12">
+      <animate attributeName="opacity" values="0.12;0.12;0.75;0.75;0.12;0.12" keyTimes="0;0.21;0.28;0.43;0.52;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <rect x="16" y="0" width="152" height="2.5" rx="1.25" fill="#E87536" opacity="0.35">
-      <animate attributeName="opacity" values="0.2;0.2;1;1;0.2;0.2" keyTimes="0;0.22;0.27;0.43;0.50;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="20" y="0" width="144" height="2" rx="1" fill="#7EC8A0" opacity="0.2">
+      <animate attributeName="opacity" values="0.18;0.18;0.9;0.9;0.18;0.18" keyTimes="0;0.21;0.28;0.43;0.52;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <text x="18" y="30" class="mono" font-size="11" fill="#E87536" letter-spacing="1.2">02</text>
-    <text x="18" y="57" class="sans" font-size="17" font-weight="700" fill="#E8EAED">Question</text>
-    <text x="18" y="79" class="mono" font-size="11" fill="#A1A1AA">probe edge cases</text>
-    <text x="18" y="95" class="mono" font-size="10" fill="#5A6577">break it to know it</text>
+    <text x="20" y="29" class="mono" font-size="11" fill="#5BA882">02</text>
+    <text x="20" y="56" class="sans" font-size="17" font-weight="600" fill="#E2EBE6">Question</text>
+    <text x="20" y="77" class="mono" font-size="11" fill="#8FA398">test assumptions</text>
+    <text x="20" y="92" class="mono" font-size="10" fill="#5A6F64">stay curious &amp; calm</text>
   </g>
 
-  <!-- Step 03: BUILD -->
-  <g transform="translate(455, 66)">
-    <rect width="184" height="106" rx="10" fill="#11151C" stroke="#1F2733"/>
-    <rect width="184" height="106" rx="10" fill="none" stroke="#E87536" stroke-width="1.4" opacity="0.15">
-      <animate attributeName="opacity" values="0.15;0.15;0.9;0.9;0.15;0.15" keyTimes="0;0.47;0.52;0.68;0.75;1" dur="8s" repeatCount="indefinite"/>
+  <!-- Step 03: Build -->
+  <g transform="translate(455, 62)">
+    <rect width="184" height="104" rx="12" fill="#111916" stroke="#1E2C26"/>
+    <rect width="184" height="104" rx="12" fill="none" stroke="#7EC8A0" stroke-width="1.2" opacity="0.12">
+      <animate attributeName="opacity" values="0.12;0.12;0.75;0.75;0.12;0.12" keyTimes="0;0.46;0.53;0.68;0.77;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <rect x="16" y="0" width="152" height="2.5" rx="1.25" fill="#E87536" opacity="0.35">
-      <animate attributeName="opacity" values="0.2;0.2;1;1;0.2;0.2" keyTimes="0;0.47;0.52;0.68;0.75;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="20" y="0" width="144" height="2" rx="1" fill="#7EC8A0" opacity="0.2">
+      <animate attributeName="opacity" values="0.18;0.18;0.9;0.9;0.18;0.18" keyTimes="0;0.46;0.53;0.68;0.77;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <text x="18" y="30" class="mono" font-size="11" fill="#E87536" letter-spacing="1.2">03</text>
-    <text x="18" y="57" class="sans" font-size="17" font-weight="700" fill="#E8EAED">Build</text>
-    <text x="18" y="79" class="mono" font-size="11" fill="#A1A1AA">data → model → ui</text>
-    <text x="18" y="95" class="mono" font-size="10" fill="#5A6577">own the full stack</text>
+    <text x="20" y="29" class="mono" font-size="11" fill="#5BA882">03</text>
+    <text x="20" y="56" class="sans" font-size="17" font-weight="600" fill="#E2EBE6">Build</text>
+    <text x="20" y="77" class="mono" font-size="11" fill="#8FA398">data → model → ui</text>
+    <text x="20" y="92" class="mono" font-size="10" fill="#5A6F64">keep it simple</text>
   </g>
 
-  <!-- Step 04: SHIP -->
-  <g transform="translate(669, 66)">
-    <rect width="184" height="106" rx="10" fill="#11151C" stroke="#1F2733"/>
-    <rect width="184" height="106" rx="10" fill="none" stroke="#70D6A1" stroke-width="1.4" opacity="0.15">
-      <animate attributeName="opacity" values="0.15;0.15;0.9;0.9;0.15" keyTimes="0;0.72;0.77;0.94;1" dur="8s" repeatCount="indefinite"/>
+  <!-- Step 04: Ship -->
+  <g transform="translate(669, 62)">
+    <rect width="184" height="104" rx="12" fill="#111916" stroke="#1E2C26"/>
+    <rect width="184" height="104" rx="12" fill="none" stroke="#A8DFC1" stroke-width="1.2" opacity="0.12">
+      <animate attributeName="opacity" values="0.12;0.12;0.75;0.75;0.12" keyTimes="0;0.71;0.78;0.93;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <rect x="16" y="0" width="152" height="2.5" rx="1.25" fill="#70D6A1" opacity="0.35">
-      <animate attributeName="opacity" values="0.2;0.2;1;1;0.2" keyTimes="0;0.72;0.77;0.94;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="20" y="0" width="144" height="2" rx="1" fill="#A8DFC1" opacity="0.2">
+      <animate attributeName="opacity" values="0.18;0.18;0.9;0.9;0.18" keyTimes="0;0.71;0.78;0.93;1" dur="16s" repeatCount="indefinite"/>
     </rect>
-    <text x="18" y="30" class="mono" font-size="11" fill="#70D6A1" letter-spacing="1.2">04</text>
-    <text x="18" y="57" class="sans" font-size="17" font-weight="700" fill="#E8EAED">Ship</text>
-    <text x="18" y="79" class="mono" font-size="11" fill="#A1A1AA">make it real</text>
-    <text x="18" y="95" class="mono" font-size="10" fill="#5A6577">feedback beats theory</text>
+    <text x="20" y="29" class="mono" font-size="11" fill="#7EC8A0">04</text>
+    <text x="20" y="56" class="sans" font-size="17" font-weight="600" fill="#E2EBE6">Ship</text>
+    <text x="20" y="77" class="mono" font-size="11" fill="#8FA398">put it in the world</text>
+    <text x="20" y="92" class="mono" font-size="10" fill="#5A6F64">learn, then refine</text>
   </g>
 
-  <!-- Traveling forward signal pulse between cards -->
+  <!-- Slow gliding dot along the return loop -->
   <g class="anim">
-    <circle cy="118" r="7" fill="url(#pulseGlow)" opacity="0">
-      <animate attributeName="cx" values="211;241;241;211" keyTimes="0;0.06;0.08;1" dur="8s" begin="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.06;0.08;1" dur="8s" begin="1.4s" repeatCount="indefinite"/>
+    <circle r="7" fill="url(#softDot)">
+      <animateMotion dur="12s" repeatCount="indefinite" path="M 761 168 V 196 Q 761 204 753 204 H 127 Q 119 204 119 196 V 170"/>
     </circle>
-    <circle cy="118" r="2.5" fill="#E87536" opacity="0">
-      <animate attributeName="cx" values="211;241;241;211" keyTimes="0;0.06;0.08;1" dur="8s" begin="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.06;0.08;1" dur="8s" begin="1.4s" repeatCount="indefinite"/>
-    </circle>
-
-    <circle cy="118" r="7" fill="url(#pulseGlow)" opacity="0">
-      <animate attributeName="cx" values="425;455;455;425" keyTimes="0;0.06;0.08;1" dur="8s" begin="3.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.06;0.08;1" dur="8s" begin="3.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cy="118" r="2.5" fill="#E87536" opacity="0">
-      <animate attributeName="cx" values="425;455;455;425" keyTimes="0;0.06;0.08;1" dur="8s" begin="3.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.06;0.08;1" dur="8s" begin="3.4s" repeatCount="indefinite"/>
-    </circle>
-
-    <circle cy="118" r="7" fill="url(#loopGlow)" opacity="0">
-      <animate attributeName="cx" values="639;669;669;639" keyTimes="0;0.06;0.08;1" dur="8s" begin="5.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.06;0.08;1" dur="8s" begin="5.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cy="118" r="2.5" fill="#70D6A1" opacity="0">
-      <animate attributeName="cx" values="639;669;669;639" keyTimes="0;0.06;0.08;1" dur="8s" begin="5.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.06;0.08;1" dur="8s" begin="5.4s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Return loop dot -->
-    <circle r="6" fill="url(#loopGlow)">
-      <animateMotion dur="5s" repeatCount="indefinite" path="M 761 174 V 206 Q 761 214 753 214 H 127 Q 119 214 119 206 V 176"/>
-    </circle>
-    <circle r="2.2" fill="#70D6A1">
-      <animateMotion dur="5s" repeatCount="indefinite" path="M 761 174 V 206 Q 761 214 753 214 H 127 Q 119 214 119 206 V 176"/>
+    <circle r="2.2" fill="#7EC8A0">
+      <animateMotion dur="12s" repeatCount="indefinite" path="M 761 168 V 196 Q 761 204 753 204 H 127 Q 119 204 119 196 V 170"/>
     </circle>
   </g>
 </svg>

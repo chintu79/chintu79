@@ -4,63 +4,73 @@
 
 <br/>
 
-**[Portfolio](https://shreekrishnachinta.vercel.app)** · **[LinkedIn](https://linkedin.com/in/shreekrishna-chinta)** · **[Email](mailto:shrikrishnachinta79@gmail.com)**
-
-</div>
-
-<br/>
-
-### Who I am
-
-I'm **Shreekrishna** — an AI & Data Science undergrad at AISSMS IOIT, Pune, a full-stack builder, and a student-athlete. Most of my best ideas show up mid-sprint and turn into a repo before the week is over.
-
-I like owning the whole loop — from data and backend logic to the interface people actually use.
-
-<br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
-
-### How I think
-
-<div align="center">
-<img src="assets/thinking.svg" width="100%" alt="How I think: Observe, Question, Build, Ship — continuous iteration loop"/>
-</div>
-
-- **Problem first, tools second.** Frameworks rotate; real friction doesn't.
-- **Break it to understand it.** Red-teaming LLMs, chasing edge cases, testing assumptions early.
-- **Ship end-to-end.** A notebook is a thought; a working product is proof.
-
-<br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
-
-### What's cooking
-
-<div align="center">
-<img src="assets/cooking.svg" width="100%" alt="Currently cooking: argus, obsync-plugin, dryrun, mlops and deep learning"/>
-</div>
-
-<div align="center">
-
 <sub>
-<a href="https://github.com/chintu79/argus"><b>argus</b></a> ·
-<a href="https://github.com/chintu79/obsync-plugin"><b>obsync-plugin</b></a> ·
-<a href="https://github.com/chintu79/dryrun"><b>dryrun</b></a> ·
-<a href="https://github.com/chintu79/promptocalypse"><b>promptocalypse</b></a> ·
-<a href="https://github.com/chintu79/devs_second_brain"><b>devs_second_brain</b></a>
+<a href="https://shreekrishnachinta.vercel.app"><b>portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/shreekrishna-chinta"><b>linkedin</b></a> &nbsp;·&nbsp;
+<a href="mailto:shrikrishnachinta79@gmail.com"><b>email</b></a>
 </sub>
 
 </div>
 
 <br/>
-<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
 
-### Stack
+### who i am
 
-`Python` · `TypeScript` · `C++` · `React` · `Next.js` · `Three.js` · `FastAPI` · `Node.js` · `PyTorch` · `scikit-learn` · `PostgreSQL` · `Docker` · `Linux`
+i'm **shreekrishna** — an ai & data science undergrad at aissms ioit, pune, a full-stack builder, and a student-athlete.
+
+i like quiet focus, simple systems, and owning the whole loop — from data to the interface people actually use.
 
 <br/>
 <div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
+<br/>
 
-### Live pulse
+### how i think
+
+<div align="center">
+<img src="assets/thinking.svg" width="100%" alt="How I think: Observe, Question, Build, Ship — a calm continuous loop"/>
+</div>
+
+<br/>
+
+- **start with the problem.** tools come and go; clarity stays.
+- **stay curious.** break assumptions gently until things make sense.
+- **keep it simple.** if it's calm to use, it's probably built well.
+
+<br/>
+<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
+<br/>
+
+### what's cooking
+
+<div align="center">
+<img src="assets/cooking.svg" width="100%" alt="What's cooking: argus, obsync-plugin, dryrun, mlops and deep learning"/>
+</div>
+
+<br/>
+
+<div align="center">
+<sub>
+<a href="https://github.com/chintu79/argus">argus</a> &nbsp;·&nbsp;
+<a href="https://github.com/chintu79/obsync-plugin">obsync-plugin</a> &nbsp;·&nbsp;
+<a href="https://github.com/chintu79/dryrun">dryrun</a> &nbsp;·&nbsp;
+<a href="https://github.com/chintu79/promptocalypse">promptocalypse</a> &nbsp;·&nbsp;
+<a href="https://github.com/chintu79/devs_second_brain">devs_second_brain</a>
+</sub>
+</div>
+
+<br/>
+<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
+<br/>
+
+### stack
+
+`python` · `typescript` · `c++` · `react` · `next.js` · `three.js` · `fastapi` · `node.js` · `pytorch` · `scikit-learn` · `postgresql` · `docker` · `linux`
+
+<br/>
+<div align="center"><img src="assets/rule.svg" width="100%" alt=""/></div>
+<br/>
+
+### pulse
 
 <div align="center">
 
@@ -68,10 +78,10 @@ I like owning the whole loop — from data and backend logic to the interface pe
 
 <img src="assets/graph.svg" width="100%" alt="Contribution graph — auto-refreshed daily"/>
 
-<sub>auto-refreshed daily via <a href=".github/workflows/update-profile-art.yml">GitHub Actions</a> · real data only</sub>
+<sub>updated daily via <a href=".github/workflows/update-profile-art.yml">github actions</a></sub>
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Still cooking. Check back soon."/>
+<img src="assets/footer.svg" width="100%" alt="Take it slow. Something good is cooking."/>
 
 </div>

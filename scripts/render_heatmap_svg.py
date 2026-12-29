@@ -15,14 +15,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "data", "contributions.json")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "assets", "graph.svg")
 
-BG = "#0B0D10"
-PANEL = "#10141B"
-FRAME = "#1F2733"
-MUTED = "#A1A1AA"
-INK = "#E8EAED"
-ACCENT = "#E87536"
-# level 0..4 -- blue ramp on near-black
-LEVELS = ["#1C1917", "#33241A", "#54301F", "#844A28", "#E87536"]
+BG = "#0C110F"
+PANEL = "#111916"
+FRAME = "#1E2C26"
+MUTED = "#8FA398"
+INK = "#E2EBE6"
+ACCENT = "#7EC8A0"
+# level 0..4 -- calm sage-green ramp on soft forest-charcoal
+LEVELS = ["#141D19", "#1E382C", "#2F5B46", "#4D8C6D", "#7EC8A0"]
 
 W, H = 880, 172
 CELL, GAP = 11, 3.5

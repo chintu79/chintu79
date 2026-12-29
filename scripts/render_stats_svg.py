@@ -14,14 +14,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "data", "contributions.json")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "assets", "pulse.svg")
 
-BG = "#0B0D10"
-PANEL = "#10141B"
-TILE = "#12161F"
-FRAME = "#1F2733"
-MUTED = "#A1A1AA"
-INK = "#E8EAED"
-ACCENT = "#E87536"
-GREEN = "#70D6A1"
+BG = "#0C110F"
+PANEL = "#111916"
+TILE = "#111916"
+FRAME = "#1E2C26"
+MUTED = "#8FA398"
+INK = "#E2EBE6"
+ACCENT = "#5BA882"
+GREEN = "#7EC8A0"
 
 W, H = 880, 196
 PAD = 20
@@ -55,8 +55,8 @@ parts = [
     f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="none" stroke="{FRAME}"/>',
     f'<line x1="0" y1="{TITLEBAR_H}" x2="{W}" y2="{TITLEBAR_H}" stroke="{FRAME}"/>',
 ]
-for i, dot in enumerate(["#FF5F57", "#FEBC2E", "#28C840"]):
-    parts.append(f'<circle cx="{PAD + i * 16}" cy="{TITLEBAR_H / 2}" r="5" fill="{dot}"/>')
+for i, dot in enumerate(["#243A30", "#365949", "#5BA882"]):
+    parts.append(f'<circle cx="{PAD + i * 14}" cy="{TITLEBAR_H / 2}" r="4" fill="{dot}"/>')
 parts.append(f'<text x="{W / 2}" y="{TITLEBAR_H / 2 + 4}" fill="{MUTED}" font-size="12" text-anchor="middle">shreekrishna@github: ~ $ ./stats.sh</text>')
 
 for i, (label, value, unit, caption, accent) in enumerate(tiles):
